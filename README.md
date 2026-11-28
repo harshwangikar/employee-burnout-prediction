@@ -49,4 +49,4 @@ Tanisha Arora (business context and scope), Sanjana Jadam (stakeholders and succ
 
 ## Author
 
-Harsh Wangikar · [LinkedIn](https://linkedin.com/in/harshwangikar) · [Portfolio](https://harshwangikar.github.io)
+Harsh Wangikar · [LinkedIn](https://linkedin.com/in/harshwangikar) · [Portfolio](https://harshwangikar.com)
